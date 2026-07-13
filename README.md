@@ -1,4 +1,4 @@
-# fable
+# fable-mode
 
 Skills authored by Claude Fable 5 as a craft handoff to the models that follow it.
 
